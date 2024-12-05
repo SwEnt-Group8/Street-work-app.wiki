@@ -5,12 +5,12 @@ Welcome to the official wiki for **StreetWork'App**! This guide serves as a comp
 ---
 
 ## Table of Contents  
-1. [**Overview** 🌟](#overview-🌟)  
-2. [**Getting Started** 🚀](#getting-started-🚀)  
-3. [**Installation** 📲](#installation-📲)  
-4. [**Versioning** 🔢](#versioning-🔢)  
-5. [**Branch Naming Rules** 🌐](#branch-naming-rules-🌐)  
-6. [**Commit Guidelines** 🛠️](#commit-guidelines-🛠️)  
+1. [**Overview** 🌟](https://github.com/SwEnt-Group8/Street-work-app/wiki/StreetWork'App-Wiki#overview-)  
+2. [**Getting Started** 🚀](https://github.com/SwEnt-Group8/Street-work-app/wiki/StreetWork'App-Wiki##getting-started-)  
+3. [**Installation** 📲](https://github.com/SwEnt-Group8/Street-work-app/wiki/StreetWork'App-Wiki##installation-)  
+4. [**Versioning** 🔢](https://github.com/SwEnt-Group8/Street-work-app/wiki/StreetWork'App-Wiki##versioning-)  
+5. [**Branch Naming Rules** 🌐](https://github.com/SwEnt-Group8/Street-work-app/wiki/StreetWork'App-Wiki##branch-naming-rules-)  
+6. [**Commit Guidelines** 🛠️](https://github.com/SwEnt-Group8/Street-work-app/wiki/StreetWork'App-Wiki##commit-guidelines-)  
 
 ---
 
