@@ -15,22 +15,26 @@
 1. Faire la PR
 
 ## Ordre des scrum master : 
-1. Malick   	[S3-4]
-2. Kemin	[S4-5]	
-3. Arthur 	[S5-6]
-4. Alvaro	[S6-7]
-5. Alex		[S7-8]
-6. Simon	[S8-9]
-7. Paul		[S10-11]
+1. Malick   	
+2. Kemin	
+3. Arthur 	
+4. Alvaro	
+5. Alex		
+6. Simon	
+7. Paul		
+8. Malick
+9. Kemin
 
 ## Ordre des product owner : 
-1. Kemin	[S3-4]
-2. Arthur 	[S4-5]	
-3. Alvaro	[S5-6]
-4. Alex		[S6-7]
-5. Simon	[S7-8]
-6. Paul		[S8-9]
-7. Malick   	[S10-11]
+1. Kemin	
+2. Arthur 	
+3. Alvaro	
+4. Alex		
+5. Simon	
+6. Paul		
+7. Malick
+8. Kemin
+9. Arthur   	
 
 ## Division des tâches du warmup : 
 1. Git repo & CI - Paul, Alex, Malik
